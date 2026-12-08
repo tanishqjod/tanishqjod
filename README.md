@@ -1,55 +1,145 @@
-# Tanishq Gupta
+<div align="center">
 
-Founder at [Shyvora Global](https://www.shyvoraglobal.in) · Systems Engineering, FinTech Infrastructure & Applied AI
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,50:0F172A,100:00C896&height=210&section=header&text=Tanishq%20Gupta&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=Founder%20%40%20Shyvora%20Global%20%C2%B7%20Systems%2C%20FinTech%20%26%20Applied%20AI&descAlignY=60&descSize=18&animation=fadeIn" width="100%" />
 
-[shyvoraglobal.in](https://www.shyvoraglobal.in) · [Portfolio](https://v0-tanishqguptaportfolio.vercel.app/) · [Live Terminal](https://shyvora-xau-god-production.up.railway.app/) · [LinkedIn](https://www.linkedin.com/in/tanishqgupta888/) · [tanishq@shyvoraglobal.in](mailto:tanishq@shyvoraglobal.in)
+<a href="https://www.shyvoraglobal.in">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=00E599&center=true&vCenter=true&multiline=false&width=760&lines=Sub-25ms+Market+Telemetry+%C2%B7+120+FPS+WebGPU+Shaders;In-Browser+DuckDB-Wasm+OLAP+(%3E1M+rows%2Fsec);Multi-Tenant+SaaS+%C2%B7+Postgres+RLS+%C2%B7+Deterministic+AI;Architecture+Sprints+%C2%B7+Full+Product+Builds" alt="Typing SVG" />
+</a>
 
----
+<br/>
 
-### Overview
+[![Website](https://img.shields.io/badge/shyvoraglobal.in-090D16?style=for-the-badge&logo=vercel&logoColor=00E599)](https://www.shyvoraglobal.in)
+[![Live Terminal](https://img.shields.io/badge/XAU%20God%20Terminal-090D16?style=for-the-badge&logo=railway&logoColor=00E599)](https://shyvora-xau-god-production.up.railway.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-090D16?style=for-the-badge&logo=googlechrome&logoColor=38BDF8)](https://v0-tanishqguptaportfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanishqgupta888/)
+[![Email](https://img.shields.io/badge/tanishq%40shyvoraglobal.in-090D16?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:tanishq@shyvoraglobal.in)
 
-I build low-latency web platforms, multi-tenant SaaS backends, and algorithmic trading infrastructure. Through **Shyvora Global**, I work with founders and operators across three engagement tracks: Architecture Sprints, end-to-end Product Builds, and ongoing Embedded Systems Partnerships.
-
-Most of my engineering work focuses on predictable performance under load: avoiding GC stalls in real-time feeds, keeping browser compute client-side where data sovereignty matters, enforcing strict database-level tenant isolation, and backing core paths with automated regression tests.
-
----
-
-### Selected Engineering Work
-
-#### FinTech & Trading Infrastructure
-- **[Shyvora XAU God](https://shyvora-xau-god-production.up.railway.app/)** (`TypeScript`, `Node.js`, `WebGPU`, `DuckDB-Wasm`, `PostgreSQL`)
-  Real-time XAU/USD orderflow terminal and risk engine streaming Binance L2 depth (`depth20@100ms`, `aggTrade`) and Swissquote BBO feeds at up to 40 ticks/sec. Uses pre-allocated `Float64Array` buffers to eliminate V8 GC pauses (`<25ms` ingestion), custom WebGPU shaders for 60–120 FPS depth heatmaps, in-browser DuckDB-Wasm SQL (`>1M rows/sec`, ~1.5MB RAM), 3-tier atomic POSIX persistence (`fs.renameSync`), and automated `-2.5%` / `-5.0%` / `-7.5%` drawdown circuit breakers (164 automated tests).
-- **AurumPro** (`Cloud Run`, `TypeScript`, `Market Structure`)
-  Multi-engine XAU/USD decision dashboard combining five strategy modules (SMC, ICT Killzones, SNR, BBMA, momentum) with live price feeds, volume profile, RSI, macro calendar, and execution controls.
-
-#### Multi-Tenant SaaS & Applied AI
-- **[FlowWABA](https://github.com/tanishqjod/flow-waba)** (`TypeScript`, `Turbo`, `WhatsApp Cloud API`)
-  Multi-tenant WhatsApp Business Cloud platform and AI gateway. Includes a quality-rating circuit breaker (`GREEN`/`YELLOW`/`RED`) to pause campaigns before number bans, an immutable opt-in consent ledger, 30-day volume warming limits, WhatsApp Flows cryptography, and org/workspace RBAC with hashed API keys.
-- **[Project Echo](https://github.com/tanishqjod/project-echo)** (`Expo / React Native 52`, `React 18`, `FastAPI`, `PostgreSQL`)
-  Multi-tenant cognitive safety and oral history platform enforcing database-kernel isolation via PostgreSQL `FORCE ROW LEVEL SECURITY` keyed to JWT claims (`request.jwt.claims->>'sub'`), paired with async FastAPI model routing and `<5ms` deterministic fallbacks.
-- **[clips4money](https://github.com/tanishqjod/clips4money)** (`Python 3.10+`, `FastAPI`)
-  Six-agent autonomous live-stream pipeline monitoring Twitch GQL, Kick, and YouTube Live concurrently to cut and format 1080x1920 60fps clips with automated QA gates (88/88 tests passing).
-
-#### Spatial Computing, Tooling & Client Web Platforms
-- **Project AuraSpace** (`Python`, `FastAPI`, `trimesh`, `Docker`)
-  Ingests Apple RoomPlan LiDAR JSON into watertight 3D meshes via `trimesh` and Delaunay triangulation, with `<5ms` deterministic 2D SAT-OBB collision and solar ray-casting fallbacks. Multi-stage Docker build reduced image size from 2.4GB to 420MB.
-- **AetherStream** (`TypeScript` strict) — Self-hosted low-latency game streaming architecture targeting `<16ms` glass-to-glass latency (24/24 tests passing).
-- **EximBridge** (`TypeScript`, `React`, `Zod`, `Node 20+`) — Local-first cross-border trade, customs landed-cost, and RBI FEMA realization compliance workbench.
-- **[DropRank](https://github.com/tanishqjod/droprank)** (`Node 20+`, `Docker`) — Zero-dependency entity SEO and Knowledge Graph engine with SSRF protection and AES-256-GCM encryption (54 tests passing).
-- **VocalForge & [ASSUR](https://github.com/tanishqjod/assur-web)** (`React 19`, `Tone.js`, `Web Audio API`, `Schema.org`) — Browser PWA beat-making studio and flagship artist web platform (7 tests passing).
-- **Client Web Delivery:** Shipped production websites and conversion funnels across healthcare (**Vedanvit Fertility**, Rohini), construction and tax advisory (**PTS Infra & Associates**), and beauty/e-commerce, alongside full-cycle Google Ads and Meta Ads acquisition campaigns.
+</div>
 
 ---
 
-### Technical Stack
+### `// SYSTEM SPEC`
 
-- **Languages:** TypeScript, Python 3.12, SQL, Go, WGSL (WebGPU), Bash
-- **Data & Infrastructure:** PostgreSQL (`RLS`, `pgvector`, `pg.Pool`), DuckDB-Wasm, Redis, Docker, Railway, Cloudflare Workers, Vercel, Cloud Run
-- **Frontend & Audio:** React 18/19, Next.js, Expo / React Native, WebSockets, WebGPU, Canvas / Web Audio API
+```yaml
+operator:      Tanishq Gupta (@tanishqjod)
+venture:       Shyvora Global (shyvoraglobal.in)
+engagements:   Architecture Sprints | End-to-End Product Builds | Embedded Systems Partner
+verticals:     FinTech & Trading Infra | Multi-Tenant SaaS | Deterministic AI | Spatial & Web
+core_doctrine: Zero-GC hot loops, atomic disk safety, client-side OLAP, strict tenant RLS
+```
 
 ---
 
-### Contact
+### `// LIVE MICROSTRUCTURE ARCHITECTURE (SHYVORA XAU GOD)`
 
-Available for architecture sprints, remote systems contracts, and custom product engineering.  
-Email: [tanishq@shyvoraglobal.in](mailto:tanishq@shyvoraglobal.in) · Web: [shyvoraglobal.in](https://www.shyvoraglobal.in)
+```mermaid
+flowchart LR
+    A["Binance L2 + Swissquote BBO<br/>(40 micro-ticks/sec)"] --> B["Pre-Allocated Float64Array<br/>Zero-GC Ring Buffer (&lt;25ms)"]
+    B --> C["Drawdown Circuit Breaker<br/>(-2.5% / -5.0% / -7.5%)"]
+    B --> D["WebGPU Depth Heatmaps<br/>(60-120 FPS Shaders)"]
+    B --> E["DuckDB-Wasm OLAP Worker<br/>(&gt;1M rows/sec · 1.5MB RAM)"]
+    B --> F["3-Tier Atomic Storage<br/>(L1 Cache · fs.renameSync · pg.Pool)"]
+
+    style A fill:#0f172a,stroke:#38bdf8,color:#f8fafc
+    style B fill:#0f172a,stroke:#00e599,color:#f8fafc
+    style C fill:#0f172a,stroke:#f43f5e,color:#f8fafc
+    style D fill:#0f172a,stroke:#a855f7,color:#f8fafc
+    style E fill:#0f172a,stroke:#f59e0b,color:#f8fafc
+    style F fill:#0f172a,stroke:#10b981,color:#f8fafc
+```
+
+---
+
+### `// DEPLOYED SYSTEMS & REPOSITORIES`
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://shyvora-xau-god-production.up.railway.app/">Shyvora XAU God</a> · FinTech Terminal</h4>
+      <ul>
+        <li>Streams Binance L2 depth & Swissquote BBO feeds under <code>&lt;25ms</code> via <code>Float64Array</code> ring buffers</li>
+        <li>60–120 FPS WebGPU depth heatmaps + in-browser DuckDB-Wasm OLAP (<code>0.2–9.8ms</code> queries)</li>
+        <li>L1/L2 atomic <code>fs.renameSync</code> persistence + <b>164 automated tests</b></li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/tanishqjod/flow-waba">FlowWABA</a> · WhatsApp AI Gateway</h4>
+      <ul>
+        <li>TypeScript monorepo on Meta Official WhatsApp Cloud API</li>
+        <li>Quality-rating circuit breaker (<code>GREEN/YELLOW/RED</code>), immutable consent ledger, 30-day warming</li>
+        <li>Org/Workspace multi-tenancy, RBAC, WhatsApp Flows cryptography & hashed API keys</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/tanishqjod/project-echo">Project Echo</a> · Multi-Tenant AI</h4>
+      <ul>
+        <li>Expo / React Native 52 client + React 18 console + Python FastAPI backend</li>
+        <li>PostgreSQL <code>FORCE ROW LEVEL SECURITY</code> bound to JWT claims (<code>request.jwt.claims-&gt;&gt;'sub'</code>)</li>
+        <li>Dynamic LLM routing with <code>&lt;5ms</code> deterministic offline rule fallbacks</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/tanishqjod/clips4money">clips4money 5.0</a> · Autonomous Video Swarm</h4>
+      <ul>
+        <li>Python 3.10+ & FastAPI 6-agent pipeline scanning Twitch GQL, Kick & YouTube Live</li>
+        <li>Automated 1080x1920 60fps clipping, kinetic subtitles & QA auditing gates</li>
+        <li><b>88/88 automated tests passing</b> · 100/100 QA gate certification</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>More Engineering Builds & Commercial Delivery (AetherStream · AuraSpace · EximBridge · DropRank · AurumPro · Client Platforms)</b></summary>
+<br/>
+
+| Project | Domain & Stack | Highlights |
+| :--- | :--- | :--- |
+| **AurumPro** | FinTech · Cloud Run · Market Structure | 5-engine XAU/USD matrix (SMC, ICT Killzones, SNR, BBMA, momentum) with macro & execution panel |
+| **Project AuraSpace** | Spatial Computing · Python · FastAPI · Docker | Apple RoomPlan LiDAR JSON → watertight `trimesh` 3D meshes, `<5ms` SAT-OBB fallback, Docker `2.4GB → 420MB` |
+| **AetherStream** | Cloud Gaming · Strict TypeScript | Self-hosted ultra-low-latency streaming targeting `<16ms` glass-to-glass latency (**24/24 tests passing**) |
+| **EximBridge** | Trade Compliance · TypeScript · React · Zod | Local-first landed-cost calculator, document matcher & RBI FEMA realization workbench |
+| **[DropRank](https://github.com/tanishqjod/droprank)** | Entity SEO · Node 20+ · Docker | Zero runtime dependencies, SSRF & AES-256-GCM security (**54 tests passing**) |
+| **VocalForge & [ASSUR](https://github.com/tanishqjod/assur-web)** | Web Audio · React 19 · Tone.js · Schema.org | Browser PWA beat workstation + flagship multi-territory artist web platform (**7 tests passing**) |
+| **Commercial Client Builds** | Web · Growth · Google & Meta Ads | Shipped **Vedanvit Fertility** (healthcare), **PTS Infra & Associates** (construction/tax), and e-commerce conversion systems |
+
+</details>
+
+---
+
+### `// TECH STACK`
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,js,py,go,nodejs,react,nextjs,fastapi,postgres,redis,docker,cloudflare,vercel,linux,git,figma&perline=8&theme=dark" alt="Tech Stack" />
+
+</div>
+
+---
+
+### `// GITHUB TELEMETRY`
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=tanishqjod&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090D16&title_color=00E599&icon_color=38BDF8&count_private=true" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanishqjod&layout=compact&theme=tokyonight&hide_border=true&bg_color=090D16&title_color=00E599" width="49%" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=tanishqjod&theme=tokyonight&hide_border=true&background=090D16&ring=00E599&fire=38BDF8&currStreakLabel=00E599" width="82%" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=tanishqjod&bg_color=090D16&color=94A3B8&line=00E599&point=38BDF8&area=true&hide_border=true" width="96%" />
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,50:0F172A,100:00C896&height=100&section=footer" width="100%" />
+
+</div>
